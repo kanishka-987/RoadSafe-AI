@@ -1,0 +1,84 @@
+{
+  "source_repo": "https://github.com/Boggartfly/Indian-Expressway-Traffic-Sign-Dataset",
+  "license": "MIT (Copyright (c) 2024 Parth Sane and Vivek Joshi)",
+  "capture_location": "Mumbai-Pune Expressway, Maharashtra, India (Garmin dashcam)",
+  "raw_images_total": 316,
+  "unique_images_used": 314,
+  "duplicates_removed_count": 2,
+  "duplicates_removed": [
+    {
+      "duplicate": "data\\raw\\indian_expressway\\validation\\bb4ade2c-frame_92858.jpg",
+      "kept": "data\\raw\\indian_expressway\\validation\\2f13d336-frame_92858.jpg",
+      "sha256_prefix": "100b5d81c88ef0f4"
+    },
+    {
+      "duplicate": "data\\raw\\indian_expressway\\validation\\c30b1bfe-frame_92829.jpg",
+      "kept": "data\\raw\\indian_expressway\\validation\\5829fe55-frame_92829.jpg",
+      "sha256_prefix": "a1ce1674b03389ee"
+    }
+  ],
+  "unmapped_boxes_excluded": 76,
+  "target_classes": {
+    "0": "sharp_curve",
+    "1": "steep_descent",
+    "2": "uneven_road",
+    "3": "speed_limit",
+    "4": "no_overtaking"
+  },
+  "raw_to_target_mapping": {
+    "6 (Left Curve)": "sharp_curve",
+    "12 (Right Curve)": "sharp_curve",
+    "17 (Steep decent)": "steep_descent",
+    "1 (Bump)": "uneven_road",
+    "2 (Car Speed 100)": "speed_limit",
+    "13 (Speed 100)": "speed_limit",
+    "14 (Speed 30)": "speed_limit",
+    "15 (Speed 50)": "speed_limit",
+    "16 (Speed 80)": "speed_limit",
+    "18 (Truck Speed 80)": "speed_limit",
+    "7 (No Passing)": "no_overtaking"
+  },
+  "sha256_cross_split_leakage": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "images": 220,
+      "background_images": 52,
+      "total_boxes": 236,
+      "class_boxes": {
+        "sharp_curve": 81,
+        "steep_descent": 5,
+        "uneven_road": 15,
+        "speed_limit": 111,
+        "no_overtaking": 24
+      }
+    },
+    "val": {
+      "images": 47,
+      "background_images": 8,
+      "total_boxes": 54,
+      "class_boxes": {
+        "sharp_curve": 17,
+        "steep_descent": 1,
+        "uneven_road": 4,
+        "speed_limit": 27,
+        "no_overtaking": 5
+      }
+    },
+    "test": {
+      "images": 47,
+      "background_images": 8,
+      "total_boxes": 53,
+      "class_boxes": {
+        "sharp_curve": 17,
+        "steep_descent": 1,
+        "uneven_road": 4,
+        "speed_limit": 26,
+        "no_overtaking": 5
+      }
+    }
+  }
+}

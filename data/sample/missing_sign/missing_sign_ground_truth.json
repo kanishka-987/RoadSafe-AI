@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "data_classification": "SYNTHETIC DEMONSTRATION DATA (SEPARATE FROM MODEL PREDICTIONS)",
+  "scenarios": [
+    {
+      "scenario_id": "SCENARIO_A_ALL_OBSERVED",
+      "display_label": "Scenario A \u2014 All Expected Signs Present (Demo)",
+      "segment_id": "MS_DEMO_A",
+      "video_filename": "missing_sign_all_observed.mp4",
+      "video_path": "data/sample/missing_sign/missing_sign_all_observed.mp4",
+      "expected_sign_inventory": [
+        "sharp_curve",
+        "narrow_bridge",
+        "speed_limit"
+      ],
+      "signs_included_in_video": [
+        "sharp_curve",
+        "narrow_bridge",
+        "speed_limit"
+      ],
+      "sign_visibility_status": {
+        "sharp_curve": "clear",
+        "narrow_bridge": "clear",
+        "speed_limit": "clear"
+      },
+      "frame_timestamps_s": {
+        "sharp_curve": [
+          0.0
+        ],
+        "narrow_bridge": [
+          1.33
+        ],
+        "speed_limit": [
+          3.0
+        ]
+      },
+      "coverage_info": {
+        "duration_seconds": 6.0,
+        "total_frames": 144,
+        "coverage_adequate": true
+      },
+      "expected_demo_outcome": "All expected signs visually present across adequately covered footage.",
+      "is_synthetic_demo": true
+    },
+    {
+      "scenario_id": "SCENARIO_B_POTENTIALLY_MISSING",
+      "display_label": "Scenario B \u2014 Potentially Missing Narrow Bridge Sign (Demo)",
+      "segment_id": "MS_DEMO_B",
+      "video_filename": "missing_sign_potentially_missing.mp4",
+      "video_path": "data/sample/missing_sign/missing_sign_potentially_missing.mp4",
+      "expected_sign_inventory": [
+        "sharp_curve",
+        "narrow_bridge",
+        "speed_limit"
+      ],
+      "signs_included_in_video": [
+        "sharp_curve",
+        "speed_limit"
+      ],
+      "sign_visibility_status": {
+        "sharp_curve": "clear",
+        "speed_limit": "clear"
+      },
+      "frame_timestamps_s": {
+        "sharp_curve": [
+          0.0
+        ],
+        "speed_limit": [
+          2.79
+        ]
+      },
+      "coverage_info": {
+        "duration_seconds": 6.0,
+        "total_frames": 144,
+        "coverage_adequate": true
+      },
+      "expected_demo_outcome": "Narrow Bridge unobserved despite adequate coverage (Potentially Missing if inventory verified; Inventory Not Verified under sample data).",
+      "is_synthetic_demo": true
+    },
+    {
+      "scenario_id": "SCENARIO_C_PARTIALLY_OBSTRUCTED",
+      "display_label": "Scenario C \u2014 Partially Obstructed Sign (Demo)",
+      "segment_id": "MS_DEMO_C",
+      "video_filename": "missing_sign_partially_obstructed.mp4",
+      "video_path": "data/sample/missing_sign/missing_sign_partially_obstructed.mp4",
+      "expected_sign_inventory": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "signs_included_in_video": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "sign_visibility_status": {
+        "sharp_curve": "clear",
+        "narrow_bridge": "partially_obstructed"
+      },
+      "frame_timestamps_s": {
+        "sharp_curve": [
+          0.0
+        ],
+        "narrow_bridge": [
+          1.79
+        ]
+      },
+      "coverage_info": {
+        "duration_seconds": 6.0,
+        "total_frames": 144,
+        "coverage_adequate": true
+      },
+      "expected_demo_outcome": "Sharp Curve clear; Narrow Bridge partially obstructed (Partially Observed / Needs Inspector Verification).",
+      "is_synthetic_demo": true
+    },
+    {
+      "scenario_id": "SCENARIO_D_INSUFFICIENT_COVERAGE",
+      "display_label": "Scenario D \u2014 Insufficient Video Coverage (Demo)",
+      "segment_id": "MS_DEMO_D",
+      "video_filename": "missing_sign_insufficient_coverage.mp4",
+      "video_path": "data/sample/missing_sign/missing_sign_insufficient_coverage.mp4",
+      "expected_sign_inventory": [
+        "sharp_curve",
+        "narrow_bridge",
+        "speed_limit"
+      ],
+      "signs_included_in_video": [],
+      "sign_visibility_status": {},
+      "frame_timestamps_s": {},
+      "coverage_info": {
+        "duration_seconds": 1.2,
+        "total_frames": 29,
+        "coverage_adequate": false
+      },
+      "expected_demo_outcome": "Uncertain \u2013 Insufficient Footage (do not flag unobserved signs as missing).",
+      "is_synthetic_demo": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+segment_id,road_name,description,road_category,known_hazards,expected_warning_signs,expected_regulatory_signs,expected_temporary_signs,inventory_source,last_verification_date,is_sample_data,notes
+DEMO-MS-06,Synthetic Foliage Rd,DEMO DATA - Obscured sign,Highway (Demo),sharp_curve,sharp_curve,,,DEMO_DATA_SYNTHETIC,2026-12-01,true,Sign is obscured by foliage; requires verification.

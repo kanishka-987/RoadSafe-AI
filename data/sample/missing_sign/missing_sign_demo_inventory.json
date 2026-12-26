@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "is_sample_data": true,
+  "segments": [
+    {
+      "segment_id": "MS_DEMO_A",
+      "road_name": "Demo Highway Corridor A (All Signs Present)",
+      "description": "Synthetic demonstration segment illustrating complete signage presence across sharp curve, narrow bridge, and speed-limit zones.",
+      "start_lat": null,
+      "start_lon": null,
+      "end_lat": null,
+      "end_lon": null,
+      "road_category": "National Highway (Demo Template)",
+      "known_hazards": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_warning_signs": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_regulatory_signs": [
+        "speed_limit"
+      ],
+      "expected_temporary_signs": [],
+      "inventory_source": "DEMO_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-12-26",
+      "is_sample_data": true,
+      "notes": "DEMO DATA \u2013 Illustrative sample information, not verified road-authority inventory."
+    },
+    {
+      "segment_id": "MS_DEMO_B",
+      "road_name": "Demo Highway Corridor B (Potentially Missing Sign)",
+      "description": "Synthetic demonstration segment where Narrow Bridge warning sign is expected but omitted from the video clip.",
+      "start_lat": null,
+      "start_lon": null,
+      "end_lat": null,
+      "end_lon": null,
+      "road_category": "National Highway (Demo Template)",
+      "known_hazards": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_warning_signs": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_regulatory_signs": [
+        "speed_limit"
+      ],
+      "expected_temporary_signs": [],
+      "inventory_source": "DEMO_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-12-26",
+      "is_sample_data": true,
+      "notes": "DEMO DATA \u2013 Illustrative sample information, not verified road-authority inventory."
+    },
+    {
+      "segment_id": "MS_DEMO_C",
+      "road_name": "Demo Highway Corridor C (Partially Obstructed Sign)",
+      "description": "Synthetic demonstration segment showing one clear sign and one partially foliage-obstructed warning sign.",
+      "start_lat": null,
+      "start_lon": null,
+      "end_lat": null,
+      "end_lon": null,
+      "road_category": "State Highway (Demo Template)",
+      "known_hazards": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_warning_signs": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_regulatory_signs": [],
+      "expected_temporary_signs": [],
+      "inventory_source": "DEMO_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-12-26",
+      "is_sample_data": true,
+      "notes": "DEMO DATA \u2013 Illustrative sample information, not verified road-authority inventory."
+    },
+    {
+      "segment_id": "MS_DEMO_D",
+      "road_name": "Demo Highway Corridor D (Insufficient Coverage)",
+      "description": "Short partial clip demonstrating insufficient road-segment footage; unobserved signs must remain Uncertain.",
+      "start_lat": null,
+      "start_lon": null,
+      "end_lat": null,
+      "end_lon": null,
+      "road_category": "National Highway (Demo Template)",
+      "known_hazards": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_warning_signs": [
+        "sharp_curve",
+        "narrow_bridge"
+      ],
+      "expected_regulatory_signs": [
+        "speed_limit"
+      ],
+      "expected_temporary_signs": [],
+      "inventory_source": "DEMO_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-12-26",
+      "is_sample_data": true,
+      "notes": "DEMO DATA \u2013 Illustrative sample information, not verified road-authority inventory."
+    }
+  ]
+}

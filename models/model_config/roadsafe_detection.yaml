@@ -1,0 +1,167 @@
+# RoadSafe AI - Multi-Class Traffic Sign Detection Configuration
+# Initial active profile: 12 classes covering all 4 priority inspection groups.
+# Extensible to 24+ classes by promoting entries from `extended_classes` into
+# `classes`, updating dataset annotations/mapping, and retraining.
+
+model:
+  weights_path: "models/weights/roadsafe_yolov8n.pt"
+  base_pretrained_architecture: "yolov8n.pt"
+  task: "detect"
+  device: "cpu"
+  imgsz: 640
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  agnostic_nms: false
+  max_detections: 100
+  small_object_area_ratio: 0.01
+  allow_custom_classes: false
+
+training:
+  dataset_yaml: "data/traffic_signs/dataset.yaml"
+  runs_dir: "outputs/detection_runs"
+  epochs: 50
+  batch: 8
+  imgsz: 640
+  patience: 15
+  workers: 0
+  seed: 42
+  optimizer: "auto"
+  lr0: 0.01
+  device: "cpu"
+
+classes:
+  0:
+    code: "sharp_curve"
+    name: "Sharp Curve"
+    group: "Road Geometry"
+    irc_reference: "IRC:67 (C-1/C-2)"
+    priority: "High"
+  1:
+    code: "steep_descent"
+    name: "Steep Descent"
+    group: "Road Geometry"
+    irc_reference: "IRC:67 (C-6)"
+    priority: "High"
+  2:
+    code: "narrow_bridge"
+    name: "Narrow Bridge"
+    group: "Road Geometry"
+    irc_reference: "IRC:67 (C-11)"
+    priority: "High"
+  3:
+    code: "road_narrows"
+    name: "Road Narrows"
+    group: "Road Geometry"
+    irc_reference: "IRC:67 (C-9/C-10)"
+    priority: "High"
+  4:
+    code: "slippery_road"
+    name: "Slippery Road"
+    group: "Road Surface & Environment"
+    irc_reference: "IRC:67 (C-16)"
+    priority: "High"
+  5:
+    code: "uneven_road"
+    name: "Uneven Road / Hump"
+    group: "Road Surface & Environment"
+    irc_reference: "IRC:67 (C-22)"
+    priority: "High"
+  6:
+    code: "pedestrian_crossing"
+    name: "Pedestrian Crossing"
+    group: "Road Users & Intersections"
+    irc_reference: "IRC:67 (C-27)"
+    priority: "Critical"
+  7:
+    code: "school_ahead"
+    name: "School Ahead"
+    group: "Road Users & Intersections"
+    irc_reference: "IRC:67 (C-28)"
+    priority: "Critical"
+  8:
+    code: "crossroad"
+    name: "Crossroad Ahead"
+    group: "Road Users & Intersections"
+    irc_reference: "IRC:67 (C-13)"
+    priority: "High"
+  9:
+    code: "speed_limit"
+    name: "Speed Limit"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-26)"
+    priority: "High"
+  10:
+    code: "no_entry"
+    name: "No Entry"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-3)"
+    priority: "Critical"
+  11:
+    code: "no_overtaking"
+    name: "No Overtaking"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-16)"
+    priority: "High"
+
+# Planned expansion slots (promote into `classes` when labelled data is verified)
+extended_classes:
+  - code: "loose_gravel"
+    name: "Loose Gravel"
+    group: "Road Surface & Environment"
+    irc_reference: "IRC:67 (C-17)"
+    priority: "High"
+  - code: "falling_rocks"
+    name: "Falling Rocks"
+    group: "Road Surface & Environment"
+    irc_reference: "IRC:67 (C-20)"
+    priority: "High"
+  - code: "cattle_crossing"
+    name: "Cattle Crossing"
+    group: "Road Users & Intersections"
+    irc_reference: "IRC:67 (C-26)"
+    priority: "High"
+  - code: "diversion_ahead"
+    name: "Diversion Ahead"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (Temporary)"
+    priority: "High"
+  - code: "lane_closed"
+    name: "Lane Closed"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (Temporary)"
+    priority: "High"
+  - code: "stop"
+    name: "Stop"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-1)"
+    priority: "Critical"
+  - code: "give_way"
+    name: "Give Way"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-2)"
+    priority: "Critical"
+  - code: "no_parking"
+    name: "No Parking"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-22)"
+    priority: "Standard"
+  - code: "u_turn_prohibited"
+    name: "U-Turn Prohibited"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (M-15)"
+    priority: "High"
+  - code: "men_at_work"
+    name: "Men at Work"
+    group: "Regulatory & Temporary"
+    irc_reference: "IRC:67 (C-29)"
+    priority: "High"
+  - code: "railway_crossing"
+    name: "Level Crossing Ahead"
+    group: "Road Users & Intersections"
+    irc_reference: "IRC:67 (C-39/C-40)"
+    priority: "Critical"
+  - code: "hospital"
+    name: "Hospital"
+    group: "Informatory"
+    irc_reference: "IRC:67 (I-10)"
+    priority: "Standard"

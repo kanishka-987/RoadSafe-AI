@@ -1,0 +1,38 @@
+# RoadSafe AI - Module 4 Visibility & Condition Assessment Thresholds
+# These thresholds drive explainable OpenCV/NumPy image-quality measurements.
+# No single metric is treated as definitive proof of physical sign damage.
+# Adjust empirically after calibrating on labelled Indian road-sign imagery.
+
+roi:
+  padding_ratio: 0.18
+  analysis_min_size: 64
+  analysis_max_size: 256
+  min_valid_side_px: 12
+  low_resolution_area_px: 1600  # e.g., smaller than ~40x40 px
+
+image_quality:
+  min_mean_brightness: 45.0
+  max_mean_brightness: 215.0
+  min_rms_contrast: 28.0
+  min_percentile_contrast: 65.0
+  min_laplacian_variance: 80.0
+  min_tenengrad_sharpness: 60.0
+  max_noise_estimate: 12.0
+
+color_and_condition:
+  min_mean_saturation: 35.0
+  min_vivid_pixel_ratio: 0.08
+  vivid_saturation_cutoff: 90
+  max_color_uniformity_anomaly: 0.22
+  min_surface_irregularity_score: 0.55
+
+environmental:
+  max_dark_pixel_ratio: 0.45
+  max_overexposed_pixel_ratio: 0.65
+  max_illumination_quadrant_std: 45.0
+  min_backlighting_delta: 45.0
+  max_haze_index: 0.62
+
+temporal:
+  persistence_ratio: 0.50
+  min_observations_for_persistence: 2

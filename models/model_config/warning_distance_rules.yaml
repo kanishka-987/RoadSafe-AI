@@ -1,0 +1,39 @@
+# RoadSafe AI - Module 7 Warning-Distance Reference Configuration
+#
+# IMPORTANT: Entries marked `is_verified_standard: false` are ILLUSTRATIVE
+# PROTOTYPE PLACEHOLDERS ONLY — they are NOT official Indian road standards
+# (e.g., IRC:67 values depend on exact road geometry, design speed, sight
+# distance, and jurisdiction-specific authority circulars).
+# Replace entries with verified values from your applicable authority standard
+# and set `is_verified_standard: true` before operational use.
+
+jurisdiction: "Unverified Prototype Template (replace with verified authority table)"
+
+references:
+  - hazard_type: "sharp_curve"
+    road_type: "national_highway"
+    speed_kmh: 80
+    min_advance_distance_m: 120.0
+    source_reference: "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD"
+    is_verified_standard: false
+
+  - hazard_type: "narrow_bridge"
+    road_type: "national_highway"
+    speed_kmh: 80
+    min_advance_distance_m: 100.0
+    source_reference: "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD"
+    is_verified_standard: false
+
+  - hazard_type: "steep_descent"
+    road_type: "state_highway"
+    speed_kmh: 60
+    min_advance_distance_m: 90.0
+    source_reference: "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD"
+    is_verified_standard: false
+
+  - hazard_type: "pedestrian_crossing"
+    road_type: "urban_arterial"
+    speed_kmh: 50
+    min_advance_distance_m: 60.0
+    source_reference: "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD"
+    is_verified_standard: false

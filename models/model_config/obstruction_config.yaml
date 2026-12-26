@@ -1,0 +1,55 @@
+# RoadSafe AI - Module 5 Obstruction Detection Configuration
+# NOTE: General-purpose pretrained object detectors (e.g., COCO) ONLY cover
+# classes such as car, truck, bus, motorcycle, bicycle, and person. They do NOT
+# reliably detect poles, billboards, advertisement boards, or tree branches.
+# Supply custom-trained detection/segmentation weights for full coverage.
+
+auxiliary_detector:
+  enabled: false
+  weights_path: "models/weights/obstruction_yolov8n.pt"
+  task: "detect"  # "detect" or "segment"
+  device: "cpu"
+  confidence_threshold: 0.30
+  iou_threshold: 0.45
+  imgsz: 640
+  # Label -> canonical obstruction category mapping
+  class_category_map:
+    car: "parked_vehicle"
+    truck: "parked_vehicle"
+    bus: "parked_vehicle"
+    motorcycle: "parked_vehicle"
+    bicycle: "parked_vehicle"
+    person: "other_roadside_object"
+    tree: "vegetation"
+    branch: "tree_branch"
+    foliage: "vegetation"
+    vegetation: "vegetation"
+    pole: "pole"
+    billboard: "advertisement_board"
+    banner: "advertisement_board"
+    signboard: "advertisement_board"
+
+spatial:
+  context_padding_ratio: 0.40
+  partial_overlap_threshold: 0.10
+  substantial_overlap_threshold: 0.35
+  containing_ratio_uncertain: 0.90
+  containing_area_multiplier: 3.0
+  min_sign_area_for_certainty_px: 1600
+  sign_overlap_threshold: 0.12
+
+vegetation:
+  enabled: true
+  hsv_hue_min: 30
+  hsv_hue_max: 90
+  hsv_sat_min: 40
+  hsv_val_min: 35
+  exg_min_threshold: 18.0
+  min_overlap_ratio: 0.08
+  substantial_overlap_ratio: 0.30
+  require_boundary_crossing: true
+  skip_informatory_green_signs: true
+
+temporal:
+  persistence_ratio: 0.60
+  min_observations_for_persistence: 2

@@ -1,0 +1,68 @@
+# RoadSafe AI - Module 8 Transparent Inspection Priority Framework
+#
+# IMPORTANT: Priorities represent INSPECTION URGENCY for maintenance triage —
+# NOT scientifically calibrated crash/accident probabilities.
+# Severity is evaluated SEPARATELY from model confidence: a high-confidence
+# minor observation never becomes Critical inspection priority.
+
+framework_version: "1.0"
+
+# Base severity scores (0-100) reflecting operational signage-inspection impact.
+# Rationale: absence or heavy occlusion of hazard/regulatory guidance carries
+# higher triage urgency than mild image-quality degradation or unverified notes.
+category_base_severity:
+  missing_sign: 85.0
+  substantial_obstruction: 78.0
+  inadequate_warning_distance: 72.0
+  partial_obstruction: 55.0
+  sign_damage_anomaly: 60.0
+  fading_deterioration: 48.0
+  poor_visibility: 42.0
+  uncertain_finding: 30.0
+  temporary_sign_missing: 80.0
+
+# Visibility impact multiplier adjustments (additive points capped at 0-100)
+visibility_impact_bonus:
+  none: 0.0
+  low: 4.0
+  moderate: 10.0
+  high: 16.0
+
+# Hazard context bonus (based on road-sign safety role / IRC priority class)
+hazard_context_bonus:
+  standard: 0.0
+  high: 8.0
+  critical: 15.0
+
+# Evidence quality scores (0-1)
+evidence_quality_multiplier:
+  strong: 1.0
+  moderate: 0.78
+  limited: 0.45
+
+# Minimum evidence reliability required before assigning an actionable priority
+# (below this threshold the finding is labelled "Insufficient evidence").
+min_evidence_reliability: 0.35
+
+# Priority thresholds applied to the deterministic inspection priority score (0-100).
+# Score = severity_score * (0.75 + 0.25 * evidence_reliability)
+# Rationale: severity dominates (75% floor) while higher evidence reliability
+# provides moderate tie-breaking adjustment (up to +25%), keeping severity and
+# confidence conceptually distinct.
+priority_thresholds:
+  critical: 80.0
+  high: 60.0
+  medium: 38.0
+  low: 0.0
+
+# Conditional corrective-action recommendation library
+recommendations:
+  missing_sign: "Verify missing signage against the applicable road-authority inventory and approved local standards before scheduling replacement."
+  temporary_sign_missing: "Verify temporary diversion or work-zone signage against the approved Traffic Management Plan (TMP) and site conditions."
+  substantial_obstruction: "Inspect the obstruction source (vegetation, structure, or object) on site and clear/resolve only where confirmed to block the sign."
+  partial_obstruction: "Inspect vegetation or nearby roadside objects around the sign to confirm whether partial occlusion affects approach legibility."
+  inadequate_warning_distance: "Review sign placement and sight distance through a qualified road-engineering assessment using verified jurisdiction standards."
+  sign_damage_anomaly: "Inspect physical sign condition on site and consider maintenance or replacement if structural or surface damage is confirmed."
+  fading_deterioration: "Verify retroreflectivity and legibility in field conditions (day and night) and consider maintenance or replacement if degraded."
+  poor_visibility: "Reinspect the location under appropriate lighting and weather conditions before ordering permanent sign remediation."
+  uncertain_finding: "Conduct targeted manual field verification or collect higher-resolution/calibrated evidence before assigning corrective work."

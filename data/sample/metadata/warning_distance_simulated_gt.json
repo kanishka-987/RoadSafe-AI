@@ -1,0 +1,55 @@
+{
+  "disclaimer": "All distances below are SIMULATED GROUND TRUTH values for demonstration only \u2014 NOT real camera-measured distances or official regulatory standards.",
+  "scenarios": [
+    {
+      "scenario_id": "DEMO-WD-01",
+      "segment_id": "WD-SEG-01",
+      "sign_id": "SIGN_CURVE_01",
+      "hazard_id": "HAZ_CURVE_01",
+      "simulated_distance_m": 160.0,
+      "measurement_source": "SIMULATED GROUND TRUTH",
+      "units": "m",
+      "video": "warning_distance_simulated_adequate.mp4"
+    },
+    {
+      "scenario_id": "DEMO-WD-02",
+      "segment_id": "WD-SEG-02",
+      "sign_id": "SIGN_CURVE_02",
+      "hazard_id": "HAZ_CURVE_02",
+      "simulated_distance_m": 45.0,
+      "measurement_source": "SIMULATED GROUND TRUTH",
+      "units": "m",
+      "video": "warning_distance_simulated_near.mp4"
+    },
+    {
+      "scenario_id": "DEMO-WD-03",
+      "segment_id": "WD-SEG-03",
+      "sign_id": "SIGN_CURVE_03",
+      "hazard_id": "HAZ_CURVE_03",
+      "simulated_distance_m": 120.0,
+      "measurement_source": "SIMULATED GROUND TRUTH",
+      "units": "m",
+      "video": "warning_distance_distinguishable_pos.mp4"
+    },
+    {
+      "scenario_id": "DEMO-WD-04",
+      "segment_id": "WD-SEG-04",
+      "sign_id": "SIGN_CURVE_04",
+      "hazard_id": "HAZ_CURVE_04",
+      "simulated_distance_m": 90.0,
+      "measurement_source": "SIMULATED GROUND TRUTH",
+      "units": "m",
+      "video": "warning_distance_multi_signs_curve.mp4"
+    },
+    {
+      "scenario_id": "DEMO-WD-05",
+      "segment_id": "WD-SEG-05",
+      "sign_id": "SIGN_CURVE_05",
+      "hazard_id": "HAZ_CURVE_05",
+      "simulated_distance_m": 75.0,
+      "measurement_source": "SIMULATED GROUND TRUTH",
+      "units": "m",
+      "video": "warning_distance_hazard_marker.mp4"
+    }
+  ]
+}

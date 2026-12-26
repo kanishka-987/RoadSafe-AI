@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "description": "SAMPLE road-sign inventory template for RoadSafe AI Module 6.",
+    "warning": "ALL RECORDS IN THIS FILE ARE ILLUSTRATIVE SAMPLE DATA — NOT ACTUAL ROAD-AUTHORITY INFORMATION.",
+    "is_sample_data": true,
+    "schema_version": "1.0"
+  },
+  "segments": [
+    {
+      "segment_id": "SAMPLE-NH-001",
+      "road_name": "Sample Highway Corridor A (Demo Only)",
+      "description": "Illustrative curve and narrow bridge section — NOT real authority data.",
+      "start_lat": 19.076,
+      "start_lon": 72.8777,
+      "end_lat": 19.082,
+      "end_lon": 72.885,
+      "road_category": "National Highway",
+      "known_hazards": ["sharp_curve", "narrow_bridge"],
+      "expected_warning_signs": ["sharp_curve", "narrow_bridge"],
+      "expected_regulatory_signs": ["speed_limit"],
+      "expected_temporary_signs": [],
+      "inventory_source": "SAMPLE_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-10-01",
+      "is_sample_data": true,
+      "notes": "Example template record only. Replace with verified road-authority inventory."
+    },
+    {
+      "segment_id": "SAMPLE-SH-002",
+      "road_name": "Sample School Zone B (Demo Only)",
+      "description": "Illustrative urban school crossing — NOT real authority data.",
+      "start_lat": 12.9716,
+      "start_lon": 77.5946,
+      "end_lat": 12.9745,
+      "end_lon": 77.599,
+      "road_category": "Urban Arterial",
+      "known_hazards": ["school_zone", "pedestrian_crossing"],
+      "expected_warning_signs": ["school_ahead", "pedestrian_crossing"],
+      "expected_regulatory_signs": ["speed_limit", "no_overtaking"],
+      "expected_temporary_signs": [],
+      "inventory_source": "SAMPLE_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-09-15",
+      "is_sample_data": true,
+      "notes": "Example template record only. Replace with verified road-authority inventory."
+    },
+    {
+      "segment_id": "SAMPLE-WZ-003",
+      "road_name": "Sample Work Zone C (Demo Only)",
+      "description": "Illustrative temporary lane closure — NOT real authority data.",
+      "start_lat": 28.6139,
+      "start_lon": 77.209,
+      "end_lat": 28.618,
+      "end_lon": 77.213,
+      "road_category": "State Highway",
+      "known_hazards": ["temporary_lane_closure", "temporary_diversion"],
+      "expected_warning_signs": ["uneven_road"],
+      "expected_regulatory_signs": [],
+      "expected_temporary_signs": ["diversion_ahead", "lane_closed"],
+      "inventory_source": "SAMPLE_DATA_NOT_AUTHORITATIVE",
+      "last_verification_date": "2026-11-20",
+      "is_sample_data": true,
+      "notes": "Example template record only. Temporary signs depend on approved work-zone TMP."
+    }
+  ]
+}

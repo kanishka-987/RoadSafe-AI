@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "data_classification": "SYNTHETIC DEMONSTRATION DATA (NOT REAL ROAD EVIDENCE)",
+  "reference_notice": "Illustrative placeholder threshold (120.0 m for sharp_curve, national_highway, 80 km/h) \u2014 NOT an official Indian road-authority standard.",
+  "scenarios": [
+    {
+      "video_filename": "warning_distance_pass.mp4",
+      "video_path": "data/sample/warning_distance/warning_distance_pass.mp4",
+      "scenario_id": "SCENARIO_A_PASS",
+      "display_label": "Adequate Warning Distance \u2013 PASS demo",
+      "sign_type": "sharp_curve",
+      "hazard_type": "sharp_curve",
+      "road_type": "national_highway",
+      "speed_kmh": 80,
+      "sign_position_m": 45.0,
+      "hazard_position_m": 190.0,
+      "simulated_advance_distance_m": 145.0,
+      "reference_threshold_m": 120.0,
+      "reference_source": "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD",
+      "is_verified_standard": false,
+      "expected_result": "PASS",
+      "key_frame_timestamps_s": [
+        0.0,
+        4.67
+      ],
+      "fps": 24,
+      "duration_seconds": 6.0,
+      "resolution": "1280x720",
+      "is_synthetic_demo": true,
+      "notes": "SYNTHETIC DEMONSTRATION DATA. Sign placed at s=45.0 m ahead of sharp-curve hazard start at s=190.0 m (simulated advance distance = 145.0 m)."
+    },
+    {
+      "video_filename": "warning_distance_fail.mp4",
+      "video_path": "data/sample/warning_distance/warning_distance_fail.mp4",
+      "scenario_id": "SCENARIO_B_FAIL",
+      "display_label": "Inadequate Warning Distance \u2013 FAIL demo",
+      "sign_type": "sharp_curve",
+      "hazard_type": "sharp_curve",
+      "road_type": "national_highway",
+      "speed_kmh": 80,
+      "sign_position_m": 115.0,
+      "hazard_position_m": 170.0,
+      "simulated_advance_distance_m": 55.0,
+      "reference_threshold_m": 120.0,
+      "reference_source": "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD",
+      "is_verified_standard": false,
+      "expected_result": "FAIL",
+      "key_frame_timestamps_s": [
+        0.92,
+        3.0
+      ],
+      "fps": 24,
+      "duration_seconds": 6.0,
+      "resolution": "1280x720",
+      "is_synthetic_demo": true,
+      "notes": "SYNTHETIC DEMONSTRATION DATA. Sign placed at s=115.0 m ahead of sharp-curve hazard start at s=170.0 m (simulated advance distance = 55.0 m)."
+    },
+    {
+      "video_filename": "warning_distance_insufficient_evidence.mp4",
+      "video_path": "data/sample/warning_distance/warning_distance_insufficient_evidence.mp4",
+      "scenario_id": "SCENARIO_C_INSUFFICIENT",
+      "display_label": "Insufficient Evidence \u2013 verification demo",
+      "sign_type": "sharp_curve",
+      "hazard_type": "sharp_curve",
+      "road_type": "national_highway",
+      "speed_kmh": 80,
+      "sign_position_m": null,
+      "hazard_position_m": null,
+      "simulated_advance_distance_m": null,
+      "reference_threshold_m": 120.0,
+      "reference_source": "DEMO_PLACEHOLDER_NOT_OFFICIAL_STANDARD",
+      "is_verified_standard": false,
+      "expected_result": "NEEDS VERIFICATION",
+      "key_frame_timestamps_s": [
+        2.1,
+        4.2
+      ],
+      "fps": 24,
+      "duration_seconds": 6.0,
+      "resolution": "1280x720",
+      "is_synthetic_demo": true,
+      "notes": "SYNTHETIC DEMONSTRATION DATA. Dense fog prevents reliable sign/hazard localization; no valid longitudinal coordinates or calibration exist."
+    }
+  ]
+}

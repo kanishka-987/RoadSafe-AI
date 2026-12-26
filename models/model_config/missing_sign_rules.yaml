@@ -1,0 +1,78 @@
+# RoadSafe AI - Module 6 Missing Sign Rules Configuration
+# NOTE: Rules below are configurable advisory mappings aligned with IRC:67
+# terminology. Legal signage mandates vary by jurisdiction, design speed,
+# road class, and local authority guidelines—do NOT assume every hazard
+# universally mandates the exact same sign at every location.
+
+jurisdiction: "India (Configurable IRC:67-aligned template)"
+
+thresholds:
+  min_confidence_for_observed: 0.40
+  min_frames_for_coverage: 5
+  max_poor_visibility_ratio: 0.50
+  max_inventory_age_days: 365
+  allow_single_frame_missing_claim: false
+
+# Context hazard / temporary-condition -> candidate expected signs
+context_rules:
+  sharp_curve:
+    candidate_signs:
+      - "sharp_curve"
+    sign_type: "warning"
+    rationale: "Sharp horizontal curves typically warrant advance curve warning signage per site alignment."
+  steep_descent:
+    candidate_signs:
+      - "steep_descent"
+    sign_type: "warning"
+    rationale: "Steep downward gradients may require descent warning signage depending on grade/length."
+  narrow_bridge:
+    candidate_signs:
+      - "narrow_bridge"
+    sign_type: "warning"
+    rationale: "Bridge approaches narrower than carriageway width typically warrant advance warning signage."
+  road_narrows:
+    candidate_signs:
+      - "road_narrows"
+    sign_type: "warning"
+    rationale: "Lane drops or carriageway taper points may warrant road-narrows signage."
+  slippery_road:
+    candidate_signs:
+      - "slippery_road"
+    sign_type: "warning"
+    rationale: "High-skid-risk stretches may warrant slippery-surface warning signage."
+  uneven_road:
+    candidate_signs:
+      - "uneven_road"
+    sign_type: "warning"
+    rationale: "Speed breakers or rough pavement patches may warrant hump/rough-road warning signage."
+  school_zone:
+    candidate_signs:
+      - "school_ahead"
+    sign_type: "warning"
+    rationale: "Active school approaches typically warrant school-ahead warning signage."
+  pedestrian_crossing:
+    candidate_signs:
+      - "pedestrian_crossing"
+    sign_type: "warning"
+    rationale: "Uncontrolled zebra crossings typically warrant pedestrian-crossing warning signage."
+  crossroad:
+    candidate_signs:
+      - "crossroad"
+    sign_type: "warning"
+    rationale: "Priority junctions or hidden cross-roads may warrant intersection warning signage."
+  temporary_lane_closure:
+    candidate_signs:
+      - "lane_closed"
+      - "men_at_work"
+    sign_type: "temporary"
+    rationale: "Temporary lane closures generally require advance traffic-control signage per work-zone plan."
+  temporary_diversion:
+    candidate_signs:
+      - "diversion_ahead"
+    sign_type: "temporary"
+    rationale: "Temporary carriageway diversions generally require advance diversion guidance signage."
+  roadwork:
+    candidate_signs:
+      - "men_at_work"
+    sign_type: "temporary"
+    rationale: "Active roadwork stretches generally require temporary men-at-work warning signage."

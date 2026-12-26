@@ -1,0 +1,66 @@
+# Example class-mapping configuration for converting external datasets
+# (e.g., ITSD, Indian Expressway, Roboflow exports, Mapillary MTSD)
+# into RoadSafe AI canonical detection class codes.
+#
+# Keys are raw source label names (case-insensitive matching is performed).
+# Values must match a `code` in models/model_config/roadsafe_detection.yaml.
+# Unmapped source labels are skipped and reported in preparation stats.
+
+aliases:
+  # Road Geometry
+  "left_turn": "sharp_curve"
+  "right_turn": "sharp_curve"
+  "sharp_curve_left": "sharp_curve"
+  "sharp_curve_right": "sharp_curve"
+  "left hand curve": "sharp_curve"
+  "right hand curve": "sharp_curve"
+  "warning--curve-left--g1": "sharp_curve"
+  "warning--curve-right--g1": "sharp_curve"
+  "steep descent": "steep_descent"
+  "steep_slope": "steep_descent"
+  "dangerous_dip": "steep_descent"
+  "narrow bridge": "narrow_bridge"
+  "narrow_bridge_ahead": "narrow_bridge"
+  "warning--narrow-bridge--g1": "narrow_bridge"
+  "road narrows": "road_narrows"
+  "road_narrow_ahead": "road_narrows"
+  "warning--road-narrows--g1": "road_narrows"
+
+  # Road Surface & Environment
+  "slippery road": "slippery_road"
+  "slippery_when_wet": "slippery_road"
+  "warning--slippery-road-surface--g1": "slippery_road"
+  "bump": "uneven_road"
+  "speed_breaker": "uneven_road"
+  "hump_or_rough_road": "uneven_road"
+  "uneven road": "uneven_road"
+  "warning--road-bump--g1": "uneven_road"
+
+  # Road Users & Intersections
+  "pedestrian crossing": "pedestrian_crossing"
+  "pedestrian_crossing_ahead": "pedestrian_crossing"
+  "warning--pedestrians-crossing--g1": "pedestrian_crossing"
+  "school ahead": "school_ahead"
+  "school_zone": "school_ahead"
+  "warning--children--g1": "school_ahead"
+  "cross road": "crossroad"
+  "intersection_ahead": "crossroad"
+  "crossroad_ahead": "crossroad"
+  "warning--crossroads--g1": "crossroad"
+
+  # Regulatory & Temporary
+  "speed 20": "speed_limit"
+  "speed 30": "speed_limit"
+  "speed 40": "speed_limit"
+  "speed 50": "speed_limit"
+  "speed 60": "speed_limit"
+  "speed 80": "speed_limit"
+  "speed 100": "speed_limit"
+  "speed_limit_20": "speed_limit"
+  "speed_limit_40": "speed_limit"
+  "speed_limit_60": "speed_limit"
+  "no entry": "no_entry"
+  "regulatory--no-entry--g1": "no_entry"
+  "no overtaking": "no_overtaking"
+  "overtaking_prohibited": "no_overtaking"
+  "regulatory--no-overtaking--g1": "no_overtaking"

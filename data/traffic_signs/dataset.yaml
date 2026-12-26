@@ -1,0 +1,11 @@
+path: C:/Users/nkvka/OneDrive/Desktop/RoadSafe AI/data/traffic_signs
+train: train/images
+val: val/images
+test: test/images
+nc: 5
+names:
+  0: sharp_curve
+  1: steep_descent
+  2: uneven_road
+  3: speed_limit
+  4: no_overtaking

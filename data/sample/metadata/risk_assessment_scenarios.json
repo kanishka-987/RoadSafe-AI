@@ -1,0 +1,23 @@
+{
+  "disclaimer": "Illustrative synthetic demonstration scenarios only. Priorities are computed by the real Risk Assessment engine when findings exist \u2014 never hard-coded into live inference.",
+  "scenarios": [
+    {
+      "scenario_id": "DEMO-RK-LOW",
+      "intended_tier": "Low inspection priority",
+      "video": "risk_assessment_low_priority.mp4",
+      "notes": "Clear daytime unobstructed speed & curve signs."
+    },
+    {
+      "scenario_id": "DEMO-RK-MED",
+      "intended_tier": "Medium inspection priority",
+      "video": "risk_assessment_medium_priority.mp4",
+      "notes": "Faded sign surface under moderate contrast."
+    },
+    {
+      "scenario_id": "DEMO-RK-HIGH",
+      "intended_tier": "High inspection priority",
+      "video": "risk_assessment_high_priority.mp4",
+      "notes": "Densely obstructed sign in low-light bend."
+    }
+  ]
+}
